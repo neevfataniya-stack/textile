@@ -1,0 +1,6 @@
+{
+  "name": "Global Textile Marketplace",
+  "description": "Global B2B & B2C Textile Marketplace connecting manufacturers, suppliers, wholesalers, fashion brands, and buyers worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
